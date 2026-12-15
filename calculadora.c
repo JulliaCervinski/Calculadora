@@ -10,8 +10,7 @@ int main(){
     int *p = malloc(quant*sizeof(int));
 
     
-
-    for(int i=0; i<quant; i++){
+for(int i=0; i<quant; i++){
         printf("\nDigite o numero %d\n", i+1);
         scanf("%d", &p[i]);
     }
@@ -34,3 +33,4 @@ int main(){
 
     return 0;
 }
+    
