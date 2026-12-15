@@ -3,15 +3,18 @@
 
 
 int main(){
+    system("cls");
     int quant;
-    printf("Quantos numeros voce deseja somar, subtrair ou multiplicar?\n");
+    printf("\n\n\n\nQuantos numeros voce deseja somar, subtrair ou multiplicar?\npara sair digite zero\n\n");
     scanf("%d", &quant);
 
     float *p = (float *) malloc(quant*sizeof(float));
 
     
-
-    if(quant!=2){   
+    if(quant==0){
+        printf("\n\n\nfinalizando programa...\n\n\n\n ");
+    }
+    else if(quant!=2){   
             for(int i=0; i<quant; i++){
                 printf("\nDigite o numero %d\n", i+1);
                 scanf("%f", &p[i]);
@@ -36,11 +39,20 @@ int main(){
             printf("\nDigite o numero %d\n", i+1);
             scanf("%f", &p[i]);
         }
-        float soma=p[0]+p[1];
-        float subtracao=p[0]-p[1];        
-        float multiplicacao=p[0]*p[1];
-        float divisao=p[0]/p[1];
-        printf("\n\n\nsoma: %.2f\n\nSubtracao:%.2f\n\nMultiplicacao:%.2f\n\nDivisao:%.2f\n\n", soma, subtracao, multiplicacao, divisao);
+
+        if(p[1]!=0){
+            float soma=p[0]+p[1];
+            float subtracao=p[0]-p[1];        
+            float multiplicacao=p[0]*p[1];
+            float divisao=p[0]/p[1];
+            printf("\n\n\nsoma: %.2f\n\nSubtracao:%.2f\n\nMultiplicacao:%.2f\n\nDivisao:%.2f\n\n", soma, subtracao, multiplicacao, divisao);
+        }else{
+            float soma=p[0]+p[1];
+            float subtracao=p[0]-p[1];        
+            float multiplicacao=p[0]*p[1];
+            printf("\n\n\nsoma: %.2f\n\nSubtracao:%.2f\n\nMultiplicacao:%.2f\n\n", soma, subtracao, multiplicacao);
+            printf("[obs: nao e possivel dividir um numero por zero!]\n\n\n\n");
+        }
     }
 
     return 0;
