@@ -62,6 +62,6 @@ int main(){
             printf("[obs: nao e possivel dividir um numero por zero!]\n\n\n\n");
         }
     }
-
+    free(p);
     return 0;
 }
