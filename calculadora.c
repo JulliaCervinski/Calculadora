@@ -8,11 +8,19 @@ int main(){
     printf("\n\n\n\nQuantos numeros voce deseja somar, subtrair ou multiplicar?\npara sair digite zero\n\n");
     scanf("%d", &quant);
 
-    float *p = (float *) malloc(quant*sizeof(float));
-
-    
-    if(quant==0){
+    if (quant == 0) {
         printf("\n\n\nfinalizando programa...\n\n\n\n ");
+        return 0;
+    }
+    if (quant < 0) {
+        printf("\nNumero invalido!\n");
+        return 1;
+    }
+
+    float *p = malloc(quant * sizeof *p);
+    if (p == NULL) {
+        printf("\nSem memoria!\n");
+        return 1;
     }
     else if(quant!=2){   
             for(int i=0; i<quant; i++){
