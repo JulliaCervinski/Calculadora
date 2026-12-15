@@ -6,7 +6,9 @@ int main(){
     system("cls");
     int quant;
     printf("\n\n\n\nQuantos numeros voce deseja somar, subtrair ou multiplicar?\npara sair digite zero\n\n");
+    printf("\n-----------------------------------------------------\n");
     scanf("%d", &quant);
+    printf("-----------------------------------------------------\n");
 
     if (quant == 0) {
         printf("\n\n\nfinalizando programa...\n\n\n\n ");
@@ -25,7 +27,9 @@ int main(){
     else if(quant!=2){   
             for(int i=0; i<quant; i++){
                 printf("\nDigite o numero %d\n", i+1);
+                printf("\n-----------------------------------------------------\n");
                 scanf("%f", &p[i]);
+                printf("-----------------------------------------------------\n");
             }
             float soma=0;
             for (int i=0; i<quant;i++){
@@ -45,7 +49,9 @@ int main(){
     }else{
         for(int i=0; i<quant; i++){
             printf("\nDigite o numero %d\n", i+1);
+            printf("\n-----------------------------------------------------\n");
             scanf("%f", &p[i]);
+            printf("-----------------------------------------------------\n");
         }
 
         if(p[1]!=0){
