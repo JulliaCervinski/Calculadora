@@ -7,7 +7,7 @@ int main(){
     printf("Quantos numeros voce deseja somar, subtrair ou multiplicar?\n");
     scanf("%d", &quant);
 
-    float *p = malloc(quant*sizeof(float));
+    float *p = (float *) malloc(quant*sizeof(float));
 
     
 
