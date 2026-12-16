@@ -4,7 +4,7 @@
 
 int main(){
     system("cls");
-    int quant;
+    int quant=0;
     printf("\n\n\n\nQuantos numeros voce deseja somar, subtrair ou multiplicar?\npara sair digite zero\n\n");
     printf("\n-----------------------------------------------------\n");
     scanf("%d", &quant);
